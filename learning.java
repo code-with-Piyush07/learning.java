@@ -11,7 +11,7 @@ class A extends Object{
 }
 class B extends A{
    public B(){
-      super(5);
+     this(5) ;
       System.out.println("inn B");
    }
    public B(int n){
