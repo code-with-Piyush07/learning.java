@@ -1,8 +1,26 @@
------BEGIN OPENSSH PRIVATE KEY-----
-b3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW
-QyNTUxOQAAACCbgsaWR/LUBXILYaqPB5mBGcz8tz9WM5aGqZ9cymBxQAAAAKitoYiEraGI
-hAAAAAtzc2gtZWQyNTUxOQAAACCbgsaWR/LUBXILYaqPB5mBGcz8tz9WM5aGqZ9cymBxQA
-AAAEBoXxemc9hDePyxCG618o0cC5VeElXafSASboxz3wBM/JuCxpZH8tQFcgthqo8HmYEZ
-zPy3P1Yzloapn1zKYHFAAAAAIHBpeXVzaEBQSVlVU0hzLU1hY0Jvb2stQWlyLmxvY2FsAQ
-IDBAU=
------END OPENSSH PRIVATE KEY-----
+class A extends Object{
+   public  A(){
+      super();
+      System.out.println("in A");
+      
+   }
+   public A(int n){
+      super();
+      System.out.println("in A int");
+   }
+}
+class B extends A{
+   public B(){
+      super(5);
+      System.out.println("inn B");
+   }
+   public B(int n){
+      super(n);
+      System.out.println("in B int");
+   }
+}
+class learning{
+   public static void main(String[] args) {
+      B obj = new B();
+   }
+}
