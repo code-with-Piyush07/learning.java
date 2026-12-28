@@ -1,8 +1,8 @@
-class learning{
-   public static void main(String[] args) {
-      Advcalc calc = new Advcalc();
-      int r = calc.add(4,5);
-      int s = calc.multi(4,5);
-      System.out.println(r + " " + s);
-   }
-}
+-----BEGIN OPENSSH PRIVATE KEY-----
+b3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW
+QyNTUxOQAAACCbgsaWR/LUBXILYaqPB5mBGcz8tz9WM5aGqZ9cymBxQAAAAKitoYiEraGI
+hAAAAAtzc2gtZWQyNTUxOQAAACCbgsaWR/LUBXILYaqPB5mBGcz8tz9WM5aGqZ9cymBxQA
+AAAEBoXxemc9hDePyxCG618o0cC5VeElXafSASboxz3wBM/JuCxpZH8tQFcgthqo8HmYEZ
+zPy3P1Yzloapn1zKYHFAAAAAIHBpeXVzaEBQSVlVU0hzLU1hY0Jvb2stQWlyLmxvY2FsAQ
+IDBAU=
+-----END OPENSSH PRIVATE KEY-----
